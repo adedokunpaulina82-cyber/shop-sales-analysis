@@ -1,4 +1,4 @@
-# She Code Africa – Assignment 3: Shop Sales Analysis
+Assignment 3: Shop Sales Analysis
 
 ## Project Overview
 This project analyses shop sales data using Python and Pandas as part of the She Code Africa Data Science with AI training programme (Week 3).
